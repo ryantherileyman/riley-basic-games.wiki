@@ -25,4 +25,25 @@ Each map consists of:
 * List of available floors.  Each floor has an ID number, and an associated texture.  The ID numbers must be unique, and must be 0 or a positive integer.  The expectation is that the floor with an ID of 0 is the most common floor.  The rendering engine will draw it only once, repeated over the entire playing field.  Other floors are really just sprites that are rendered on top of it, and that do not act as a barrier.
 * List of available barriers.  Each barrier has an ID number, and an associated texture.  The ID numbers must be unique, and must be a positive integer.
 * Floor grid, with "height" rows and "width" entries per row.  This is just a nested array of numbers, starting at the top left.  Each number must be a valid floor ID.
-* Barrier grid.  Each number must be a valid barrier ID.
+* Barrier grid.  Each number must be a valid barrier ID.  A value of 0 means there is no barrier.
+
+
+## Levels
+Each level defines information about game play and win conditions, and is playable within the context of a larger campaign.
+
+A level consists of:
+* Reference to the map.
+* Starting snake definition:  position, length, speed, growth rate, and maximum health.  Note that in story mode, the snake does not necessarily instantly die if it strikes a barrier.  Instead, it loses a single point of health.  If the level designer wants the snake to die striking a single barrier, they can set the maximum health to 1.
+* Win condition:  the player can beat the level one of several ways.  1) By the number times the snake eats a specified food item.  2) By reaching a specified snake length.  3) By surviving for a specified length of time.
+* List of food items that will randomly appear on the field.
+* List of dangers that will randomly appear on the field.
+
+For objects that appear randomly on the field:
+* Reference to the object name.  The available food items and dangers are hard-coded into the game.  The standard red apple, for example, will have a name of "Apple".
+* Type of trigger.  1) Re-appear when eaten or otherwise de-spawned.  2) Timed.  3) When the snake hits a certain length.
+* Percent chance per frame that it will spawn, once it has been triggered.  Specifying 100 here means it always spawns.
+* Maximum number of times it will spawn.
+
+Note that the same object can be specified multiple times.  This allows, for example, multiple apples to appear on the field at the same time, if desired.
+
+Note that object characteristics, such as the effect a particular type of food might have on the snake, will be hard-coded into the game.
