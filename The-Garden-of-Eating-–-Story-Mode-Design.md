@@ -36,6 +36,7 @@ A level consists of:
 * Optional opening, closing, and losing cut-scene.
 * Optional reference to replacement textures for the snake, food items, and danger objects.  If not set, the defaults will be used.
 * Optional reference to replacement sound effects sub-folder.  Each sound effect file that the level designer wants replaced must have the same filename as the default, but placed in this sub-folder within the "sounds" sub-folder of the campaign.
+* Music loops.  Initially, this can just be a reference to a music file.  However, support for dynamic music loops is highly desired.
 * Starting snake definition:  position, length, speed, growth rate, and maximum health.  Note that in story mode, the snake does not necessarily instantly die if it strikes a barrier.  Instead, it loses a single point of health.  If the level designer wants the snake to die striking a single barrier, they can set the maximum health to 1.
 * Win condition:  the player can beat the level one of several ways.  1) By the number times the snake eats a specified food item.  2) By reaching a specified snake length.  3) By surviving for a specified length of time.
 * List of food items that will randomly appear on the field.
@@ -46,6 +47,7 @@ For objects that appear randomly on the field:
 * Type of trigger.  1) Re-appear when eaten or otherwise de-spawned.  2) Timed.  3) When the snake hits a certain length.
 * Percent chance per second that it will spawn, once it has been triggered.  Specifying 100 here means it always spawns.
 * Maximum number of times it will spawn.
+* Optional range of floor ID's on top of which it can spawn.  This can be used to control where on the map food items or dangers can spawn.  If not set, objects can randomly appear anywhere based on its type.
 
 Note that the same object can be specified multiple times.  This allows, for example, multiple apples to appear on the field at the same time, if desired.
 
@@ -73,3 +75,18 @@ Each visual event can be one of the following:
 Most visual events can also specify whether to "fade in" and/or "fade out" visually from the last event.  This will use alpha blending over a specified amount of time.
 
 The cut-scene designer is responsible for matching visual cues to the single audio track.  The audio track should therefore contain both the music and sound effects mixed together.
+
+
+## Prioritizing Features
+I will be prioritizing these features as follows:
+1. Loading of campaigns, levels, and maps is an absolute requirement.
+2. Levels must reference the map, starting snake definition, and the list of food item spawns.  The "eat a certain number of a specified food item" win condition will be the first to be supported.
+3. Having at least one type of food item beyond the standard "Apple".
+4. Having at least one type of danger.  For example, a "Spike" coming up from beneath the ground.
+5. Additional food items with effects on the snake.
+6. Support the additional win conditions.
+7. Support for dynamic music loops.
+8. Additional types of dangers.
+9. Add cut-scene support.
+10. Add replacement texture support.
+11. Add replacement sound effect support.
