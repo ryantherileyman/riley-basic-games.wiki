@@ -7,6 +7,7 @@ The following example shows the structure of a cut-scene:
       visualEventList: [
         {
           framesSinceLastEvent: 0, // Required, 0 or positive integer; there are 60 frames per second
+          fadeFrames: 30, // Optional, will use alpha blending to visually fade in or out this event
           eventType: "color", // Required, one of "color", "texture", "showMap", "showSnake", "moveSnake", "hideSnake", "showFood", "hideFood", "showDanger", "hideDanger"
           color: { red: 0, green: 0, blue: 0 }, // Only if eventType is "color"
           texture: "level-1-opening.png", // Only if eventType is "texture", this example references the "textures/level-1-opening.png" file
