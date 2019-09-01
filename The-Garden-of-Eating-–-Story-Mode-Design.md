@@ -41,7 +41,7 @@ A level consists of:
 For objects that appear randomly on the field:
 * Reference to the object name.  The available food items and dangers are hard-coded into the game.  The standard red apple, for example, will have a name of "Apple".
 * Type of trigger.  1) Re-appear when eaten or otherwise de-spawned.  2) Timed.  3) When the snake hits a certain length.
-* Percent chance per frame that it will spawn, once it has been triggered.  Specifying 100 here means it always spawns.
+* Percent chance per second that it will spawn, once it has been triggered.  Specifying 100 here means it always spawns.
 * Maximum number of times it will spawn.
 
 Note that the same object can be specified multiple times.  This allows, for example, multiple apples to appear on the field at the same time, if desired.
