@@ -85,10 +85,10 @@ I will be prioritizing these features as follows:
 2. Levels must reference the map, starting snake definition, and the list of food item spawns.  The "eat a certain number of a specified food item" win condition will be the first to be supported.
 3. Having at least one type of food item beyond the standard "Apple".
 4. Having at least one type of danger.  For example, a "Spike" coming up from beneath the ground.
-5. Additional food items with effects on the snake.
-6. Support the additional win conditions.
-7. Support for dynamic music loops.
-8. Additional types of dangers.
-9. Add cut-scene support.
+5. Add cut-scene support.
+6. Additional food items with effects on the snake.
+7. Support the additional win conditions.
+8. Support for dynamic music loops.
+9. Additional types of dangers.
 10. Add replacement texture support.
 11. Add replacement sound effect support.
