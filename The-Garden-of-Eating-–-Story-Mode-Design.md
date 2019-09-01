@@ -47,3 +47,26 @@ For objects that appear randomly on the field:
 Note that the same object can be specified multiple times.  This allows, for example, multiple apples to appear on the field at the same time, if desired.
 
 Note that object characteristics, such as the effect a particular type of food might have on the snake, will be hard-coded into the game.
+
+
+## Cut-scenes
+A cut-scene will play either before or after a level.
+
+Each cut-scene consists of:
+* A single audio track that will play through to completion.  It is up to the level designer to mix the audio together using an external editor (such as Audacity).
+* List of timed visual events, to be played out in sequential order.  For each event, specify the type, and the time in seconds since the last event that it should occur.
+
+Each visual event can be one of the following:
+* Single color covering the entire screen.
+* Single texture covering the entire screen.  The texture is expected to look correct in a 16:9 resolution.
+* Display a playing field.  Reference any map.
+* Display the snake.  Provide a position and length.
+* Move or grow the snake.  Provide the direction to move.
+* Hide the snake.
+* Display an object.  Provide information about the type of object, and its position on the field.  Also provide an "instance ID" that can be referenced by future visual events (ie. the "move" and "hide" events).
+* Move an object.
+* Hide an object.
+
+Most visual events can also specify whether to "fade in" and/or "fade out" visually from the last event.  This will use alpha blending over a specified amount of time.
+
+The cut-scene designer is responsible for matching visual cues to the single audio track.  The audio track should therefore contain both the music and sound effects mixed together.
