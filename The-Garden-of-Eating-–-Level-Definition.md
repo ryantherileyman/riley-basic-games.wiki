@@ -61,3 +61,5 @@ The following example shows the structure of a level:
         }
       ],
     }
+
+See the [Cut-scene Definition](https://github.com/ryantherileyman/riley-basic-games/wiki/The-Garden-of-Eating-%E2%80%93-Cutscene-Definition) page for more information about the cut-scene related properties.
