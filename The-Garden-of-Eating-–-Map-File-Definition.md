@@ -1,0 +1,23 @@
+Map files can be stored in JSON format.  Each map file is located in the "maps" sub-folder of a campaign's main folder.  It is referenced in the campaign by its base filename.
+
+The following example shows the structure of a map file:
+
+    {
+      width: 25, // Required
+      height: 12, // Required
+      floorList: [
+        { 0, "grass-main.png" },
+        { 1, "grass-alternate.png" }
+      ], // Required
+      barrierList: [
+        { 0, "shrub.png" }
+      ], // Required
+      floorGrid: [
+        [ 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ],
+        /* etc... 12 rows worth ... */
+      ],
+      barrierGrid: [
+        [ 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1 ],
+        /* etc... 12 rows worth ... */
+      ]
+    }
