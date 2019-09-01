@@ -5,9 +5,11 @@ Addition of the story mode for The Garden of Eating is intended to achieve the f
 
 This page acts as the initial design document.  It will be updated after implementation to indicate which features are included, and which had to be thrown out.
 
+Campaign, map, and level definitions will most likely be stored as JSON files.
+
 
 ## Campaigns
-Each campaign will be placed in its own sub-folder, within the base "campaigns" folder.  Publishing the file formats will enable players to create their own campaigns.  To play a campaign, the main menu will simply enumerate the sub-folders available and present the choices in the UI.  The most likely file format will be JSON.
+Each campaign will be placed in its own sub-folder, within the base "campaigns" folder.  Publishing the file formats will enable players to create their own campaigns.  To play a campaign, the main menu will simply enumerate the sub-folders available and present the choices in the UI.
 
 Within the campaign's sub-folder, there can be the following files:
 * "campaign.json" - Defines the entire campaign, with named references to various assets.  The campaign will consist of the name to appear in the menu, and a list of sequential level definitions.
