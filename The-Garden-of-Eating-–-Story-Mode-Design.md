@@ -33,6 +33,9 @@ Each level defines information about game play and win conditions, and is playab
 
 A level consists of:
 * Reference to the map.
+* Optional opening, closing, and losing cut-scene.
+* Optional reference to replacement textures for the snake, food items, and danger objects.  If not set, the defaults will be used.
+* Optional reference to replacement sound effects sub-folder.  Each sound effect file that the level designer wants replaced must have the same filename as the default, but placed in this sub-folder within the "sounds" sub-folder of the campaign.
 * Starting snake definition:  position, length, speed, growth rate, and maximum health.  Note that in story mode, the snake does not necessarily instantly die if it strikes a barrier.  Instead, it loses a single point of health.  If the level designer wants the snake to die striking a single barrier, they can set the maximum health to 1.
 * Win condition:  the player can beat the level one of several ways.  1) By the number times the snake eats a specified food item.  2) By reaching a specified snake length.  3) By surviving for a specified length of time.
 * List of food items that will randomly appear on the field.
