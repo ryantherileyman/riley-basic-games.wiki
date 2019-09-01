@@ -1,4 +1,4 @@
-Map files can be stored in JSON format.  Each map file is located in the "maps" sub-folder of a campaign's main folder.  It is referenced in the campaign by its base filename.
+Map files can be stored in JSON format.  Each map file is located in the "maps" sub-folder of a campaign's main folder.  It is referenced in the campaign by its base filename.  The ".json" file extension is implied.
 
 The following example shows the structure of a map file:
 
