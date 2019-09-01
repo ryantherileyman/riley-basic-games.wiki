@@ -1,7 +1,7 @@
 Addition of the story mode for The Garden of Eating is intended to achieve the following goals:
 * Ability to load customized levels and assets, within the framework of a simple game.
 * Make use of a simple game engine to tell an interactive story.
-* Save game state, so that the player can return to the same point in game play later.
+* Save game state, so that the player can return to the same point in the campaign later.
 
 This page acts as the initial design document.  It will be updated after implementation to indicate which features are included, and which had to be thrown out.
 
@@ -86,9 +86,10 @@ I will be prioritizing these features as follows:
 3. Having at least one type of food item beyond the standard "Apple".
 4. Having at least one type of danger.  For example, a "Spike" coming up from beneath the ground.
 5. Add cut-scene support.
-6. Additional food items with effects on the snake.
-7. Support the additional win conditions.
-8. Support for dynamic music loops.
-9. Additional types of dangers.
-10. Add replacement texture support.
-11. Add replacement sound effect support.
+6. Ability to save / restore the player's place within a campaign.  This can be as simple as indicating the campaign name, and level they reached.
+7. Additional food items with effects on the snake.
+8. Support the additional win conditions.
+9. Support for dynamic music loops.
+10. Additional types of dangers.
+11. Add replacement texture support.
+12. Add replacement sound effect support.
