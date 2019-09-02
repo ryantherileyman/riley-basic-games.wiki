@@ -9,7 +9,9 @@ Campaign, map, and level definitions will most likely be stored as JSON files.
 
 
 ## Campaigns
-Each campaign will be placed in its own sub-folder, within the base "campaigns" folder.  Publishing the file formats will enable players to create their own campaigns.  To play a campaign, the main menu will simply enumerate the sub-folders available and present the choices in the UI.
+There will be a "campaigns" folder containing a single file "campaign-list.json".  The main menu will parse this file to enumerate the available campaigns.  It must be an array of strings, where each string specifies the name of the sub-folder for that campaign.
+
+Each campaign will be placed in its own sub-folder, within the base "campaigns" folder.  Publishing the file formats will enable players to create their own campaigns.
 
 Within the campaign's sub-folder, there can be the following files:
 * "campaign.json" - Defines the entire campaign, with named references to various assets.  The campaign will consist of the name to appear in the menu, and a list of sequential level definitions.
