@@ -6,11 +6,11 @@ The following example shows the structure of a map file:
       width: 25, // Required
       height: 12, // Required
       floorList: [
-        { 0, "grass-main.png" },
-        { 1, "grass-alternate.png" }
+        { id: 0, filename: "grass-main.png" },
+        { id: 1, filename: "grass-alternate.png" }
       ], // Required
       barrierList: [
-        { 0, "shrub.png" }
+        { id: 0, filename: "shrub.png" }
       ], // Required
       floorGrid: [
         [ 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ],
