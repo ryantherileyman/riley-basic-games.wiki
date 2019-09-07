@@ -25,7 +25,7 @@ The following example shows the structure of a level:
         foodType: "Apple", // Only if conditionType is "onFoodEaten"
         foodCount: 10, // Only if conditionType is "onFoodEaten"
         snakeLength: 150, // Only if conditionType is "onLengthReached"
-        seconds: 300, // Only if conditionType is "onTimeSurvived"
+        timePassed: 300, // Only if conditionType is "onTimeSurvived", measured in seconds
       }, // Required, fields required is based on conditionType
       foodList: [
         {
