@@ -17,9 +17,9 @@ The following example shows the structure of a level:
       snakeStart: {
         position: { x: 12, y: 6 },
         direction: "down", // Must be one of "up", "down", "left", or "right"
-        length: 3,
-        speed: 10, // Measured in tiles per second
+        length: 3
       }, // Required, all fields required
+      snakeSpeed: 10, // Required, measured in tiles per second
       winCondition: {
         conditionType: "onFoodEaten", // Must be one of "onFoodEaten", "onLengthReached", or "onTimeSurvived"
         foodType: "Apple", // Only if conditionType is "onFoodEaten"
