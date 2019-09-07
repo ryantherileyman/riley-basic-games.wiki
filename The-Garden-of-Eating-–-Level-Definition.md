@@ -19,7 +19,6 @@ The following example shows the structure of a level:
         direction: "down", // Must be one of "up", "down", "left", or "right"
         length: 3,
         speed: 10, // Measured in tiles per second
-        growthRate: 3, // Segments to grow when eating a standard "Apple"
       }, // Required, all fields required
       winCondition: {
         conditionType: "onFoodEaten", // Must be one of "onFoodEaten", "onLengthReached", or "onTimeSurvived"
@@ -34,6 +33,7 @@ The following example shows the structure of a level:
           spawnType: "onDespawn", // Must be one of "onDespawn", "onTimer", or "onLengthReached"
           chancePct: 100, // Measured in chance per second
           maxSpawnCount: 10, // Optional, but if you set this make sure you don't mess it up if it's your win condition!
+          growthRate: 3, // # segments the snake grows when eating this food
           floorIdRange: { minId: 0, maxId: 0 }, // Optional, 0 to infinite is implied
         },
         {
@@ -41,6 +41,7 @@ The following example shows the structure of a level:
           spawnType: "onTimer", // Must be one of "onDespawn", "onTimer", or "onLengthReached"
           timePassed: 5, // only if spawnType is "onTimer"
           chancePct: 25, // Measured in chance per second
+          growthRate: 1,
           floorIdRange: { minId: 1, maxId: 1 }, // Optional, this example will only spawn on specific floors
         },
         {
@@ -48,7 +49,8 @@ The following example shows the structure of a level:
           spawnType: "onLengthReached", // Must be one of "onDespawn", "onTimer", or "onLengthReached"
           lengthReached: 80, // only if spawnType is "onLengthReached"
           chancePct: 5, // Measured in chance per second
-          maxSpawnCount: 2
+          maxSpawnCount: 2,
+          growthRate: 0
         }
       ],
       dangerList: [
