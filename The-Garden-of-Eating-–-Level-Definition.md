@@ -3,63 +3,63 @@ Level definitions are embedded within the campaign file definition, inside the "
 The following example shows the structure of a level:
 
     {
-      openingCutscene: {
+      "openingCutscene": {
         /* see the Cutscene Definition page for more information */
       }, // Optional
-      winCutscene: {
+      "winCutscene": {
         /* see the Cutscene Definition page for more information */
       }, // Optional
-      lossCutscene: {
+      "lossCutscene": {
         /* see the Cutscene Definition page for more information */
       }, // Optional
-      music: "Artifact.ogg", // Optional; want to work on music loops idea further
-      map: "level-1", // Required, this example references the "maps/level-1.json" file
-      snakeStart: {
-        position: { x: 12, y: 6 },
-        direction: "down", // Must be one of "up", "down", "left", or "right"
-        length: 3
+      "music": "Artifact.ogg", // Optional; want to work on music loops idea further
+      "map": "level-1", // Required, this example references the "maps/level-1.json" file
+      "snakeStart": {
+        "position": { "x": 12, "y": 6 },
+        "direction": "down", // Must be one of "up", "down", "left", or "right"
+        "length": 3
       }, // Required, all fields required
-      snakeSpeed: 10, // Required, measured in tiles per second
-      winCondition: {
-        conditionType: "onFoodEaten", // Must be one of "onFoodEaten", "onLengthReached", or "onTimeSurvived"
-        foodType: "Apple", // Only if conditionType is "onFoodEaten"
-        foodCount: 10, // Only if conditionType is "onFoodEaten"
-        snakeLength: 150, // Only if conditionType is "onLengthReached"
-        timePassed: 300, // Only if conditionType is "onTimeSurvived", measured in seconds
+      "snakeSpeed": 10, // Required, measured in tiles per second
+      "winCondition": {
+        "conditionType": "onFoodEaten", // Must be one of "onFoodEaten", "onLengthReached", or "onTimeSurvived"
+        "foodType": "Apple", // Only if conditionType is "onFoodEaten"
+        "foodCount": 10, // Only if conditionType is "onFoodEaten"
+        "snakeLength": 150, // Only if conditionType is "onLengthReached"
+        "timePassed": 300, // Only if conditionType is "onTimeSurvived", measured in seconds
       }, // Required, fields required is based on conditionType
-      foodList: [
+      "foodList": [
         {
-          foodType: "Apple",
-          spawnType: "onDespawn", // Must be one of "onDespawn", "onTimer", or "onLengthReached"
-          chancePct: 100, // Measured in chance per second
-          maxSpawnCount: 10, // Optional, but if you set this make sure you don't mess it up if it's your win condition!
-          growthRate: 3, // # segments the snake grows when eating this food
-          floorIdRange: { minId: 0, maxId: 0 }, // Optional, 0 to infinite is implied
+          "foodType": "Apple",
+          "spawnType": "onDespawn", // Must be one of "onDespawn", "onTimer", or "onLengthReached"
+          "chancePct": 100, // Measured in chance per second
+          "maxSpawnCount": 10, // Optional, but if you set this make sure you don't mess it up if it's your win condition!
+          "growthRate": 3, // # segments the snake grows when eating this food
+          "floorIdRange": { "minId": 0, "maxId": 0 }, // Optional, 0 to infinite is implied
         },
         {
-          foodType: "Carrot",
-          spawnType: "onTimer", // Must be one of "onDespawn", "onTimer", or "onLengthReached"
-          timePassed: 5, // only if spawnType is "onTimer"
-          chancePct: 25, // Measured in chance per second
-          growthRate: 1,
-          floorIdRange: { minId: 1, maxId: 1 }, // Optional, this example will only spawn on specific floors
+          "foodType": "Carrot",
+          "spawnType": "onTimer", // Must be one of "onDespawn", "onTimer", or "onLengthReached"
+          "timePassed": 5, // only if spawnType is "onTimer"
+          "chancePct": 25, // Measured in chance per second
+          "growthRate": 1,
+          "floorIdRange": { "minId": 1, "maxId": 1 }, // Optional, this example will only spawn on specific floors
         },
         {
-          foodType: "Health Potion",
-          spawnType: "onLengthReached", // Must be one of "onDespawn", "onTimer", or "onLengthReached"
-          lengthReached: 80, // only if spawnType is "onLengthReached"
-          chancePct: 5, // Measured in chance per second
-          maxSpawnCount: 2,
-          growthRate: 0
+          "foodType": "Health Potion",
+          "spawnType": "onLengthReached", // Must be one of "onDespawn", "onTimer", or "onLengthReached"
+          "lengthReached": 80, // only if spawnType is "onLengthReached"
+          "chancePct": 5, // Measured in chance per second
+          "maxSpawnCount": 2,
+          "growthRate": 0
         }
       ],
-      dangerList: [
+      "dangerList": [
         {
-          dangerType: "Spike",
-          spawnType: "onTimer",
-          timePassed: 30,
-          changePct: 50,
-          floorIdRange: { minId: 2, maxId: 2 },
+          "dangerType": "Spike",
+          "spawnType": "onTimer",
+          "timePassed": 30,
+          "changePct": 50,
+          "floorIdRange": { "minId": 2, "maxId": 2 },
         }
       ],
     }
