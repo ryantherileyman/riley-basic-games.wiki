@@ -20,6 +20,7 @@ The following example shows the structure of a level:
         "length": 3
       }, // Required, all fields required
       "snakeSpeed": 10, // Required, measured in tiles per second
+      "snakeHealth": 3, // Required
       "winCondition": {
         "conditionType": "onFoodEaten", // Must be one of "onFoodEaten", "onLengthReached", or "onTimeSurvived"
         "foodType": "Apple", // Only if conditionType is "onFoodEaten"
