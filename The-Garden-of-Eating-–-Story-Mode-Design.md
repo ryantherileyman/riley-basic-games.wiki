@@ -60,6 +60,7 @@ Note that object characteristics, such as the effect a particular type of food m
 Danger definitions function slightly different than food definitions:
 * Dangers do not support the "onDespawn" spawn type.
 * All other spawn types require the "timePassed" property for dangers.
+* Dangers despawn automatically, so each danger definition will only allow one danger instance to exist on the playing field at any given time.
 
 
 ## Cut-scenes
