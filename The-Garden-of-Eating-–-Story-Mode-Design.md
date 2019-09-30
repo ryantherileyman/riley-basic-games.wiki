@@ -57,6 +57,10 @@ Note that the same object can be specified multiple times.  This allows, for exa
 
 Note that object characteristics, such as the effect a particular type of food might have on the snake, will be hard-coded into the game.
 
+Danger definitions function slightly different than food definitions:
+* Dangers do not support the "onDespawn" spawn type.
+* All other spawn types require the "timePassed" property for dangers.
+
 
 ## Cut-scenes
 A cut-scene will play either before or after a level.
