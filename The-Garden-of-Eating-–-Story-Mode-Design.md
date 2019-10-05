@@ -100,3 +100,12 @@ I will be prioritizing these features as follows:
 10. Additional types of dangers.
 11. Add replacement texture support.
 12. Add replacement sound effect support.
+
+
+## Notes on Additional Features
+
+Oct 5, 2019
+While designing and play-testing some of the levels for the Adam's Revenge campaign, some additional potential features have been identified:
+* Display a scoring summary screen after successfully completing a level.  Information is easily accessible on the number and total score of each food type.  This could be displayed in a table format.
+* To support story telling, it would be helpful to have the ability to trigger sound effects upon certain events occurring during game-play.  Triggers such as time passed, first food item spawning, first danger spawning, first time snake is damaged, and snake length reached are all possibilities.  This would complement the cut-scenes for story-telling; and also just provide a way to potentially spruce up game-play.  It also shouldn't be hard to implement.
+* Another potential food spawn trigger could be "onHealthFell".  Once the snake's health falls at or below this threshold, the food definition would begin spawning.  This would provide an easy way of spawning food types that heal the snake at key points during game-play.
