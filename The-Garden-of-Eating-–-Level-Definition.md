@@ -71,6 +71,11 @@ The following example shows the structure of a level:
           "floorIdRange": { "minId": 2, "maxId": 2 },
         }
       ],
+      "soundFxList": [
+          "spawnType": "onTimer", // Must be one of "onTimer", "onFirstFoodSpawn", "onFirstDangerSpawn", "onLengthReached"
+          "sound": "sfx-level-1-timed.wav",
+          "timePassed": 30 // Only if "spawnType" is "onTimer"
+      ],
     }
 
 See the [Cut-scene Definition](https://github.com/ryantherileyman/riley-basic-games/wiki/The-Garden-of-Eating-%E2%80%93-Cutscene-Definition) page for more information about the cut-scene related properties.
