@@ -31,7 +31,7 @@ The following example shows the structure of a level:
       "foodList": [
         {
           "foodType": "Apple",
-          "spawnType": "onDespawn", // Must be one of "onDespawn", "onTimer", or "onLengthReached"
+          "spawnType": "onDespawn", // Must be one of "onDespawn", "onTimer", "onLengthReached", or "onHealthFell"
           "chancePct": 100, // Measured in chance per second
           "maxSpawnCount": 10, // Optional, but if you set this make sure you don't mess it up if it's your win condition!
           "growthRate": 3, // # segments the snake grows when eating this food
@@ -39,16 +39,24 @@ The following example shows the structure of a level:
         },
         {
           "foodType": "Carrot",
-          "spawnType": "onTimer", // Must be one of "onDespawn", "onTimer", or "onLengthReached"
+          "spawnType": "onTimer", // Must be one of "onDespawn", "onTimer", "onLengthReached", or "onHealthFell"
           "timePassed": 5, // only if spawnType is "onTimer"
           "chancePct": 25, // Measured in chance per second
           "growthRate": 1,
           "floorIdRange": { "minId": 1, "maxId": 1 }, // Optional, this example will only spawn on specific floors
         },
         {
-          "foodType": "Health Potion",
-          "spawnType": "onLengthReached", // Must be one of "onDespawn", "onTimer", or "onLengthReached"
+          "foodType": "Green Apple",
+          "spawnType": "onLengthReached", // Must be one of "onDespawn", "onTimer", "onLengthReached", or "onHealthFell"
           "lengthReached": 80, // only if spawnType is "onLengthReached"
+          "chancePct": 5, // Measured in chance per second
+          "maxSpawnCount": 2,
+          "growthRate": 0
+        },
+        {
+          "foodType": "Chili Pepper",
+          "spawnType": "onHealthFell", // Must be one of "onDespawn", "onTimer", "onLengthReached", or "onHealthFell"
+          "health": 1, // only if spawnType is "onHealthFell"
           "chancePct": 5, // Measured in chance per second
           "maxSpawnCount": 2,
           "growthRate": 0
