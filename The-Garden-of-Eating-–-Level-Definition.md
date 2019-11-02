@@ -73,7 +73,7 @@ The following example shows the structure of a level:
       ],
       "soundFxList": [
         {
-          "spawnType": "onTimer", // Must be one of "onTimer", "onFirstFoodSpawn", "onFirstDangerSpawn", "onLengthReached", "onDamaged"
+          "triggerType": "onTimer", // Must be one of "onTimer", "onFirstFoodSpawn", "onFirstDangerSpawn", "onLengthReached", "onDamaged"
           "sound": "sfx-level-1-timed.wav",
           "timePassed": 30 // Only if "spawnType" is "onTimer"
         }
